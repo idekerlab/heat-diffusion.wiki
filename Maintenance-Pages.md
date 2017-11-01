@@ -5,16 +5,20 @@ Testing strategy
     * CXMate level function tests
 
 * Integration tests - goal1: verify liveness and plausibility for biological clients, goal2: plausibility test for bug fixes or replacement of underlying service in the future
-    * Spare
-    * Dense
-    * Low heat
-    * High heat
-    * Multiple connected components
-    * One connected component
-    * Complete
-    * |E| > 400000 && |N| > 20000
-    * No nodes
-    * No edges
-    * Small network
-    * Real networks from NDEx
+    * Should succeed
+        * A sparse network
+        * A dense network
+        * A complete network
+        * A large ( > 1 million edges) network
+        * A small ( > 100 edges) network
+        * Cytoscape sample networks
+        * Network with no edges
+        * Networks starting with heat on one node
+        * Networks with starting heat on all nodes
+        * Networks with starting heat on half of all nodes
+        * Real networks from NDEx
+
+    * Should fail
+        * Network without any heat
+        * Network without any nodes
 
